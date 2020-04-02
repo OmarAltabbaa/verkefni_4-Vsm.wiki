@@ -7,3 +7,5 @@
 
 ## koði fyrir slave arduino
 
+[koði](https://github.com/OmarAltabbaa/verkefni_4-Vsm/blob/master/salve2.ino)
+
