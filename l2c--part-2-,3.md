@@ -16,4 +16,4 @@
 
 ### b. Hvað þýðir að það er engin tala í Master kóðanum?
 
-####
+#### Because it is the master that sends orders to the slave
